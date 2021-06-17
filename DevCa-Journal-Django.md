@@ -14,7 +14,7 @@ ___
 
 # MVC 디자인패턴과 장고의 MVT패턴
   |디자인패턴| MVC 패턴   | MVT 패턴|
-  |:--------:|:---------:|:-------:|
+  |:----------------:|:-------------------:|:-------------------:|
   |M         | Model     | Model   |
   |V         | View      | Template|
   |C         | Controller| <span style="color:red"> View </span> |
