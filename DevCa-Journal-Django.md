@@ -2,7 +2,7 @@ Welcome to the Django-Study wiki!
 
 
 # 목차 
-[1. Django](#장고-개요)
+[1. Django 개요](#장고-개요)
 
 
 ___
