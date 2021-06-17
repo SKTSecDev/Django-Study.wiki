@@ -1,4 +1,4 @@
-````Welcome to the Django-Study wiki!
+Welcome to the Django-Study wiki!
 
 
 # 목차 
