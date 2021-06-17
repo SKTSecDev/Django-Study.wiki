@@ -17,7 +17,7 @@ ___
   |:----------------:|:-------------------:|:-------------------:|
   |M         | Model     | Model   |
   |V         | View      | Template|
-  |C         | Controller| <**View ** |
+  |C         | Controller| **View ** |
 
 # 장고 개요
  - 정의    
