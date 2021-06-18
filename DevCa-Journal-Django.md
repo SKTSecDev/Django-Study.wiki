@@ -2,8 +2,8 @@ Welcome to the Django-Study wiki!
 
 
 # 목차 
-[1. Django 개요](#장고-개요)
-[2. 장고로 프로젝스 수행하기(#장고로-프로젝트-수행하기)
+[1. Django 개요](#장고-개요)  
+[2. 장고로 프로젝트 수행하기](#장고로-프로젝트-수행하기)
 
 
 ___
@@ -12,9 +12,12 @@ ___
  - 페이지 제목의 약어 : DevCa Journal(Development Capability Journal) Django
  - 작성 툴 : Github Wiki(markdown)
  - 자료 참조법 : 최신 업데이트가 상단에 위치함, 주요 내용은 목차 참조 
-
 ___
-# 장고로 프로젝트 수행하기 
+# 마크다운 유틸리티
+- WYSIWIG 에디터 \: https://stackedit.io/app#
+- 다이어그램 작성 에디터 \: [mermaid](https://mermaid-js.github.io/mermaid-live-editor/edit/#eyJjb2RlIjoic3RhdGVEaWFncmFtLXYyXG4gICAgWypdIC0tPiBTdGlsbFxuICAgIFN0aWxsIC0tPiBbKl1cbiAgICBTdGlsbCAtLT4gTW92aW5nXG4gICAgTW92aW5nIC0tPiBTdGlsbFxuICAgIE1vdmluZyAtLT4gQ3Jhc2hcbiAgICBDcmFzaCAtLT4gWypdXG4gICAgICAgICAgICAiLCJtZXJtYWlkIjoie1xuICBcInRoZW1lXCI6IFwiZGVmYXVsdFwiXG59IiwidXBkYXRlRWRpdG9yIjp0cnVlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6dHJ1ZX0)
+___
+# 장고로 웹 서비스 개발하기
 - M    V    T 순서 + URL(접속URL)  
 PyCharm을 활용하여 진행 
 1. PyCharm에서 Project 생성 
@@ -27,7 +30,7 @@ PyCharm을 활용하여 진행
 8. 모델 설계
 9. 뷰 만들기 
 10. 템플릿 만들기 
-11. URL 만들기 
+11. URL 만들기 : 대표적인 화면은 CRUD
 
 ___
 # MVC 디자인패턴과 장고의 MVT패턴
