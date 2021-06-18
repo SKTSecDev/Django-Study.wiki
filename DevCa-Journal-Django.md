@@ -14,11 +14,7 @@ ___
 
 ___
 # 장고로 프로젝트 수행하기 
-```mermaid
-graph LR
-A(입력)-->B[연산]
-B-->C(출력)
-```
+
 
 PyCharm을 활용하여 진행 
 1. PyCharm에서 Project 생성 
