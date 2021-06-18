@@ -12,6 +12,10 @@ ___
  - 페이지 제목의 약어 : DevCa Journal(Development Capability Journal) Django
  - 작성 툴 : Github Wiki(markdown)
  - 자료 참조법 : 최신 업데이트가 상단에 위치함, 주요 내용은 목차 참조 
+
+___
+# 장고 튜토리얼 
+ - https://docs.djangoproject.com/ko/3.2/intro/tutorial01/
 ___
 # 마크다운 유틸리티
 - WYSIWYG 에디터 \: https://stackedit.io/app#
@@ -23,19 +27,17 @@ PyCharm을 활용하여 진행
 1. PyCharm에서 Project 생성 
 2. 장고 설치 : 명령어 예시) `$ pip install "django~=3.0.0" `
 3. 장고 프로젝트 생성  : 명령어 예시) `$ django-admin startproject web_study`
-4. 설정하기 : DB  명령어 예시) `python manage.py migrate`
-5. DB 초기화 
+4. 설정하기(모델이 데이터 스키마와 일치하는 지 확인) `$ python manage.py makemigrations`    
+5. DB 초기화 : 명령어 예시) `$ python manage.py migrate`
 6. 관리자 계정 만들기 
-7. 앱 만들기 : 서비스별로 생성(blog, cafe, mail 등)
-8. 모델 설계 : 데이터
-9. 뷰 만들기 : 기능
-10. 템플릿 만들기 : 화면
+7. 앱 만들기(서비스별로 생성(blog, cafe, mail 등))
+8. 모델 설계(데이터)
+9. 뷰 만들기(기능)
+10. 템플릿 만들기(화면)
 11. URL 만들기 : 대표적인 화면은 CRUD
 <details markdown="1">
 <summary>간단한 기동 과정</summary>
-
 <!--summary 아래 빈칸 공백 두고 내용을 적는공간-->
-
   `D:\GitHub\DjangoStudy>python -m pip install --upgrade pip`
 `Collecting pip`
   `Downloading https://files.pythonhosted.org/packages/cd/82/04e9aaf603fdbaecb4323b9e723f13c92c245f6ab2902195c53987848c78/pip-21.1.2-py3-none-any.whl (1.5MB)`
