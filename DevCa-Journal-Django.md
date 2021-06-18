@@ -3,6 +3,7 @@ Welcome to the Django-Study wiki!
 
 # 목차 
 [1. Django 개요](#장고-개요)
+[2. 장고로 프로젝스 수행하기(#장고로-프로젝트-수행하기)
 
 
 ___
@@ -14,8 +15,7 @@ ___
 
 ___
 # 장고로 프로젝트 수행하기 
-
-
+- M    V    T 순서 + URL(접속URL)  
 PyCharm을 활용하여 진행 
 1. PyCharm에서 Project 생성 
 2. 장고 설치 
