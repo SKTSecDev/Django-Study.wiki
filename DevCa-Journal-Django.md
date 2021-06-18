@@ -18,7 +18,7 @@ ___
 - 다이어그램 작성 에디터 \: [mermaid](https://mermaid-js.github.io/mermaid-live-editor/edit/#eyJjb2RlIjoic3RhdGVEaWFncmFtLXYyXG4gICAgWypdIC0tPiBTdGlsbFxuICAgIFN0aWxsIC0tPiBbKl1cbiAgICBTdGlsbCAtLT4gTW92aW5nXG4gICAgTW92aW5nIC0tPiBTdGlsbFxuICAgIE1vdmluZyAtLT4gQ3Jhc2hcbiAgICBDcmFzaCAtLT4gWypdXG4gICAgICAgICAgICAiLCJtZXJtYWlkIjoie1xuICBcInRoZW1lXCI6IFwiZGVmYXVsdFwiXG59IiwidXBkYXRlRWRpdG9yIjp0cnVlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6dHJ1ZX0)
 ___
 # 장고로 웹애플리케이션 개발하기
-- M    V    T 순서 + URL(접속URL)  
+- M(모델)    V(기능)    T(화면) 순서 + URL(접속URL)  
 PyCharm을 활용하여 진행 
 1. PyCharm에서 Project 생성 
 2. 장고 설치 : 명령어 예시) `$ pip install "django~=3.0.0" `
