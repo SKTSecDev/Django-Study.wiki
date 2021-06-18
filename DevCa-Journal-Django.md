@@ -3,7 +3,7 @@ Welcome to the Django-Study wiki!
 
 # 목차 
 [1. Django 개요](#장고-개요)  
-[2. 장고로 프로젝트 수행하기](#장고로-프로젝트-수행하기)
+[2. 장고로 웹애플리케이션 개발하기](#장고로-웹애플리케이션-개발하기)
 
 
 ___
@@ -17,7 +17,7 @@ ___
 - WYSIWIG 에디터 \: https://stackedit.io/app#
 - 다이어그램 작성 에디터 \: [mermaid](https://mermaid-js.github.io/mermaid-live-editor/edit/#eyJjb2RlIjoic3RhdGVEaWFncmFtLXYyXG4gICAgWypdIC0tPiBTdGlsbFxuICAgIFN0aWxsIC0tPiBbKl1cbiAgICBTdGlsbCAtLT4gTW92aW5nXG4gICAgTW92aW5nIC0tPiBTdGlsbFxuICAgIE1vdmluZyAtLT4gQ3Jhc2hcbiAgICBDcmFzaCAtLT4gWypdXG4gICAgICAgICAgICAiLCJtZXJtYWlkIjoie1xuICBcInRoZW1lXCI6IFwiZGVmYXVsdFwiXG59IiwidXBkYXRlRWRpdG9yIjp0cnVlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6dHJ1ZX0)
 ___
-# 장고로 웹 서비스 개발하기
+# 장고로 웹애플리케이션 개발하기
 - M    V    T 순서 + URL(접속URL)  
 PyCharm을 활용하여 진행 
 1. PyCharm에서 Project 생성 
