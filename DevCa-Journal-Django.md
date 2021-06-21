@@ -60,7 +60,7 @@ ___
              - polls/models.py : class Question, class Choice
          10. 모델의 활성화 
              - 모델 생성/변경을 장고에게 알림
-             `$ python manage.py makemigrations polls`
+             `$ python manage.py makemigrations polls`   
          11. 테이블 생성 
              - 모델과 관련한 테이블 데이터베이스에 생성
 ___
