@@ -16,6 +16,53 @@ ___
 ___
 # 장고 튜토리얼 
  - https://docs.djangoproject.com/ko/3.2/intro/tutorial01/
+   
+   - 개요    
+      - 장고를 활용해서 설문조사(polls) 앱을 만드는 과정으로 구성
+   - 내용 : 프로젝트, 앱, 뷰, DB테이블, 모델,    
+        1. 프로젝트 생성 : 장고 인스턴스를 구성하는 수많은 설정들을 생성    
+            `$ django-admin startproject mysite`  // 여기서는 mysite 라는 프로젝트
+
+        2. 개발서버 바로 기동 
+             `$ python manage.py runserver`
+               - 기동 결과 서버 주소 : http://127.0.0.1:8000/
+               - 다른 포트인 8080 포트로 기동 하려면 : `$ python manage.py runserver 8080`
+               - 특징 : 기동된 서버는 파이선 코드를 변경을 자동으로 인식(예외 : 파일 추가 사항 등)
+        3. 앱 만들기(여기서는 polls 앱) 
+              `$ python manage.py startapp polls`
+                 - polls 디렉토리가 생성 됩니다. 
+                 - 앱 디렉토리 내의 주요 파일 : admin.py, apps.py, models.py, views.py, tests.py
+        4. 뷰 작성 (polls/views.py)
+           - 뷰는 http request를 받아서 http response로 응답합니다. 
+        5. 뷰 호출을 위해 뷰와 연관된 URL 작성 필요 : urls.py 
+           - urlpatterns 내에 작성 
+        6. 데이터베이스 설치 
+           - 장고는 기본적으로 SQLite를 사용하도록 구성됨(설치 없이 사용 가능)
+           - 실제 프로젝트에서는 PostgreSQL 등 확장성 있는 DB 사용 권장
+           - 다른 DB 사용 시 : DB바인딩 설치, DATABASES'default' 항목의 값 변경 
+              - 변경 필요 항목 : ENGINE, NAME 
+        7. mysite/settings.py 
+           - DB사용자 권한 : create database
+           - TIME_ZONE
+           - INSTALLED_APPS : 기본 제공 
+                - 관리용 : django.contrib.admin 
+                - 인증 : django.contrib.auth
+                - 컨텐츠 타입용 프레임워크 : django.contrib.contenttypes
+                - 세션 프레임워크: django.contrib.sessions
+                - 메시징 프레임워크: django.contrib.messages 
+                - 정적파일 관리 프레임워크 : django.contrib.staticfiles
+         8. 애플리케이션에 필요한 DB테이블 생성 
+            `$ python manage.py migrate` 
+             - migrate시 참조 : INSTALLED_APPS
+         9. 모델 생성 : polls/models.py
+             - 모델의 정의 : 부가적인 메타데이터를 가진 DB의 구조(layout)
+             - 장고의 DRY원칙 : 데이터 모델을 한 곳에서 정의(반복 않기)
+             - polls/models.py : class Question, class Choice
+         10. 모델의 활성화 
+             - 모델 생성/변경을 장고에게 알림
+             `$ python manage.py makemigrations polls`
+         11. 테이블 생성 
+             - 모델과 관련한 테이블 데이터베이스에 생성
 ___
 # 마크다운 유틸리티
 - WYSIWYG 에디터 \: https://stackedit.io/app#
