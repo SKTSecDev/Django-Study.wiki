@@ -19,7 +19,7 @@ ___
    
 ### 개요    
  - 장고를 활용해서 설문조사(polls) 앱을 만드는 과정으로 구성
-### 내용 : 프로젝트, 앱, 뷰, DB테이블, 모델, 
+### 핵심 키워드 : 프로젝트, 앱, 뷰, DB테이블, 모델, 
 
    
 1. 프로젝트 생성 : 장고 인스턴스를 구성하는 수많은 설정들을 생성    
@@ -29,7 +29,7 @@ ___
              `$ python manage.py runserver`   
                - 기동 결과 서버 주소 : http://127.0.0.1:8000/ㅡ
                - 다른 포트인 8080 포트로 기동 하려면 : `$ python manage.py runserver 8080`   
-               - 특징 : 기동된 서버는 파이선 코드를 변경을 자동으로 인식(예외 : 파일 추가 사항 등)   
+               - 특징 : 기동된 서버는 파이선 코드 변경을 자동으로 인식(예외 : 파일 추가 사항 등)   
 3. 앱 만들기(여기서는 polls 앱)    
               `$ python manage.py startapp polls`
                  - polls 디렉토리가 생성 됩니다.    
@@ -59,13 +59,32 @@ ___
 9. 모델 생성 : polls/models.py   
              - 모델의 정의 : 부가적인 메타데이터를 가진 DB의 구조(layout)   
              - 장고의 DRY원칙 : 데이터 모델을 한 곳에서 정의(반복 않기)   
-             - polls/models.py : class Question, class Choice       
-10. 모델의 활성화    
+             - polls/models.py 
+                `class Question:`
+                `class Choice: `      
+10. 모델의 활성화 : makemigrations   
              - 모델 생성/변경을 장고에게 알림   
+             - 앱을 위한 DB스키마 생성
+             - 파이썬 DB접근 API를 생성 : Question/Choice 객체에 접근
              `$ python manage.py makemigrations polls`  
    
 11. 테이블 생성 
              - 모델과 관련한 테이블 데이터베이스에 생성   
+             `$ python manage.py migrate`
+12. API 가지고 놀기    
+             - 파이썬 쉘 진입 명령어 : ` $ python manage.py shell `
+    >>> from polls.models import Choice, Question      
+        # Import the model classes we just wrote.           
+    >>> Question.objects.all()      
+    <QuerySet []>    
+     \# No questions are in the system yet.  
+13. 관리자 생성 
+              `$ python manage.py createsuperuser`
+14. 관리 사이트에서 app 변경가능하도록 만들기    
+    polls/admin.py     
+        ` from django.contrib import admin`   
+         `from .models import Question`   
+         `admin.site.register(Question)`     
 ___
 # 마크다운 유틸리티
 - WYSIWYG 에디터 \: https://stackedit.io/app#
