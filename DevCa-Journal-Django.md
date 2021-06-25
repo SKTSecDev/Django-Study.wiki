@@ -12,6 +12,10 @@ ___
  - 페이지 제목의 약어 : DevCa Journal(Development Capability Journal) Django
  - 작성 툴 : Github Wiki(markdown)
  - 자료 참조법 : 최신 업데이트가 상단에 위치함, 주요 내용은 목차 참조 
+___
+# 장고 개발자 로드맵
+참조 : https://philosopher-chan.tistory.com/919   
+ ![image](https://user-images.githubusercontent.com/61168313/123358009-9faa7280-d5a5-11eb-8c42-093223c833f2.png)
 
 ___
 # 장고 튜토리얼 
