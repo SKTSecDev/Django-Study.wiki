@@ -13,6 +13,26 @@ ___
  - 작성 툴 : Github Wiki(markdown)
  - 자료 참조법 : 최신 업데이트가 상단에 위치함, 주요 내용은 목차 참조 
 ___
+# 브라우저 개발자 도구 활용을 통한 쉬운 JS 디버그 
+  - F12버튼을 통해서 개발자 도구를 기동후에 작업하면 편리 
+
+___
+# 사용자 요구사항 변경에 능동적 대처, CSS
+  - 사용자의 웹페이지 스타일에 대한 빈번한 요구에 쉽게 대응 가능   
+  - HTML의 <head> 태그 내에 CSS파일을 링크 걸어서 사용(ㅇㅇㅇ.css파일은 별도 생성)    
+  `    <head>   
+        <title> About me | 브로콜리 웹사이트</title>           
+    <!-- <style>   
+        nav {background-color: darkgreen; font-size: 150%; text-align: center;}      
+        nav a {color: white;}      
+    </style> -->   
+    <link href="./site.css" rel="stylesheet" type="text/css">   
+    </head> `        
+  - CSS파일 예제    
+     `nav {background-color: darkgreen; font-size: 150%; text-align: center;}
+      nav a {color: yellow;}`
+___
+
 # 개발 : 프론트엔드와 백엔드  
   - 프론트 엔드 : 사용자가 보게 되는 화면을 만드는 개발 영역 
      - 제작 도구 : HTML, CSS, JS 
