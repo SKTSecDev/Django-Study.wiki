@@ -29,7 +29,7 @@ ___
             <span id="valueA"> 1</span> + <span id="valueB">2</span> = <span id="valueC">3</span>
         </p>
         ```
-  - 자바 스크립트      
+  - JS CODE 예시          
    
  ``` html
        <script type="text/javascript">
