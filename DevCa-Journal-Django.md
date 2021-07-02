@@ -37,7 +37,7 @@ ___
                 // alert("Hello, world!");
                 let a = document.getElementById("inputA").value; 
                 let b = document.getElementById("inputB").value; 
-                c = a + b;
+                
                 document.getElementById("valueA").innerHTML = a; 
                 document.getElementById("valueB").innerHTML = b; 
                 document.getElementById("valueC").innerHTML = Number(a) + Number(b);                 
