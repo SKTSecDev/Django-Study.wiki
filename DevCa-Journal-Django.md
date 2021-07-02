@@ -12,6 +12,41 @@ ___
  - 페이지 제목의 약어 : DevCa Journal(Development Capability Journal) Django
  - 작성 툴 : Github Wiki(markdown)
  - 자료 참조법 : 최신 업데이트가 상단에 위치함, 주요 내용은 목차 참조 
+
+___
+# 자바 스크립트 예시 
+  - HTML 화면에서 특정 영역을 지정하고 계산기를 구현   
+     - 특정 영역 지정 태그 : \<span\> 
+     - 특정 엘리먼트ID의 값을 동적으로 변경 : document.getElementById("valueA").innerHTML = a;     
+        ```html
+        <label for="inputA">a</label>
+        <input id="inputA" value=1 onkeyup="doSomething()"> 
+
+        <label for="inputB">b</label>
+        <input id="inputB" value=1 onkeyup="doSomething()"> 
+
+        <p> 
+            <span id="valueA"> 1</span> + <span id="valueB">2</span> = <span id="valueC">3</span>
+        </p>
+        ```
+  - 자바 스크립트      
+   
+ ``` html
+       <script type="text/javascript">
+            function doSomething(){
+                // alert("Hello, world!");
+                let a = document.getElementById("inputA").value; 
+                let b = document.getElementById("inputB").value; 
+                c = a + b;
+                document.getElementById("valueA").innerHTML = a; 
+                document.getElementById("valueB").innerHTML = b; 
+                document.getElementById("valueC").innerHTML = Number(a) + Number(b);                 
+            }
+        </script> 
+ ```     
+
+
+
 ___
 # 브라우저 개발자 도구 활용을 통한 쉬운 JS 디버그 
   - F12버튼을 통해서 개발자 도구를 기동후에 작업하면 편리 
@@ -20,17 +55,21 @@ ___
 # 사용자 요구사항 변경에 능동적 대처, CSS
   - 사용자의 웹페이지 스타일에 대한 빈번한 요구에 쉽게 대응 가능   
   - HTML의 <head> 태그 내에 CSS파일을 링크 걸어서 사용(ㅇㅇㅇ.css파일은 별도 생성)    
-  `    <head>   
+  ```html
+    <head>   
         <title> About me | 브로콜리 웹사이트</title>           
     <!-- <style>   
         nav {background-color: darkgreen; font-size: 150%; text-align: center;}      
         nav a {color: white;}      
     </style> -->   
     <link href="./site.css" rel="stylesheet" type="text/css">   
-    </head> `        
+    </head> 
+```        
   - CSS파일 예제    
-     `nav {background-color: darkgreen; font-size: 150%; text-align: center;}
-      nav a {color: yellow;}`
+     ```html
+      nav {background-color: darkgreen; font-size: 150%; text-align: center;}
+      nav a {color: yellow;}
+     ```
 ___
 
 # 개발 : 프론트엔드와 백엔드  
