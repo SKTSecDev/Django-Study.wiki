@@ -31,7 +31,7 @@ ___
         ```
   - JS CODE 예시          
    
- ``` html
+ ``` java script
        <script type="text/javascript">
             function doSomething(){
                 // alert("Hello, world!");
