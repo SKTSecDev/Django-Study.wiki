@@ -1,4 +1,11 @@
 ___   
+# 부트스트랩 컴포넌트 사용하기 
+  - 부트스트랩 웹 사이트에서 컴포넌트 찾기 : https://getbootstrap.com/docs/4.6/components/
+  - 마음에 드는 스타일로 결정    
+![image](https://user-images.githubusercontent.com/61168313/124295038-55bc2080-db93-11eb-86a1-d27a80d96ddd.png)   
+  - html의 body 태그내에 붙여 넣기      
+
+___   
 # body 태그 안에 부트스트랩의 js 적용하기 
 - 해당 페이지 링크 : https://getbootstrap.com/docs/4.6/getting-started/introduction/#js   
        
