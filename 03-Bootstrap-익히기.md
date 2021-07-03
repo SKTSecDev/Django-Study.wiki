@@ -1,3 +1,40 @@
+___   
+# ul과 li를 이용해서 Login 스타일을 하나 추가로 생성 
+```html   
+   <ul class="navbar-nav ml-auto">
+       <li class="nav-item">
+           <a class="nav-link" href="#">Login</a>
+       </li>
+   </ul>
+```  
+   -  \<a class="nav-link" href="#">Login\</a>  : nav-link로 nav-bar에 Login 생성 
+   -  \<ul class="navbar-nav ml-auto"> : ml의 의미는 margin left임, ml-auto로 설정되면 Login이 맨 오른쪽에 붙게 됨   
+___
+# Bootstrap Spacing   
+ ## - 마진 : 영역 외부 공간
+ ## - 패딩 : 영역 내부 공간 
+   - 마진 설정 : div class="row my-5"  // 위쪽으로 마진 5만큼 설정    
+```html   
+<div class="container">
+        <div class="row my-5">
+            <div class="col-9">
+                <h1>About me</h1>
+                <h2>IT엔지니어</h2>
+                <p> 개발을 좋아합니다. </p>
+                <a href="./index.html"> 홈 화면으로 가기</a>
+                <br/><br/>
+                <button onclick="whatTimeIsIt()">현재 시각</button>
+                <br/><br/>
+            </div>
+            <div class="col-3">
+                <!-- <img src="./images/snowroad.jpg" width="600px"> 고정크기 그림사이즈-->
+                <img src="./images/snowroad.jpg" class="img-fluid">
+
+            </div>
+        </div>
+    </div>
+```   
+
 ___
 # Background color 지정
  - 코드 작성 형식
@@ -12,7 +49,9 @@ ___
       <div class="p-3 mb-2 bg-dark text-white">.bg-dark</div>
       <div class="p-3 mb-2 bg-white text-dark">.bg-white</div>
       <div class="p-3 mb-2 bg-transparent text-dark">.bg-transparent</div>
-   ```       
+   ``` 
+![image](https://user-images.githubusercontent.com/61168313/124354096-38478f00-dc45-11eb-9574-c890c1f33935.png)
+      
   - 코드 적용 사례 
     - bg-info, bg-secondary, bg-warning 등       
 ```html   
@@ -117,7 +156,14 @@ ___
   - html의 body 태그내에 붙여 넣기      
 
 ___   
-# body 태그 안에 부트스트랩의 js 적용하기 
+# Bootstrap 사용하기 위한 기본 환경 설정 : css와 javascript 
+## 1) css : head 태그 안에 적용
+- 헤당 페이지 링크 : https://getbootstrap.com/docs/4.6/getting-started/introduction/#css
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+   
+```   
+## 2) javascript : body 태그 안에 적용
 - 해당 페이지 링크 : https://getbootstrap.com/docs/4.6/getting-started/introduction/#js   
        
 ``` html
