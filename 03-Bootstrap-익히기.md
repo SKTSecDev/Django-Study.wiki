@@ -79,7 +79,7 @@ ___
 
 ___   
 # 다운로드 받은 bootstrap으로 css적용       
-  - bootstrap-grid.min.css      
+  ### bootstrap제공의 css를 정의하는 파일 : bootstrap-grid.min.css     
    ```html
         <link href="./bootstrap4/css/bootstrap-grid.min.css" rel="stylesheet" type="text/css">   
    ```         
