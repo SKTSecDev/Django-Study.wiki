@@ -1,4 +1,27 @@
 ___   
+# 구역을 구분(div)하여 container클래스 적용으로 공백 확보    
+  - class="container"
+```html
+        <div class="container">
+            <h1>About me</h1>
+            <h2>IT엔지니어</h2>
+            <p> 개발을 좋아합니다. </p>
+            <a href="./index.html"> 홈 화면으로 가기</a>
+            <br>
+            <button onclick="whatTimeIsIt()">현재 시각</button>
+            <hr/>
+
+            <img src="./images/snowroad.jpg" width="600px">
+        </div>
+```    
+![image](https://user-images.githubusercontent.com/61168313/124344109-83dd4700-dc0b-11eb-8abc-225a12b62d98.png)
+
+
+
+
+
+
+___   
 # 부트스트랩 컴포넌트 사용하기 
   - 부트스트랩 웹 사이트에서 컴포넌트 찾기 : https://getbootstrap.com/docs/4.6/components/
   - 마음에 드는 스타일로 결정    
