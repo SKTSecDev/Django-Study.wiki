@@ -1,5 +1,10 @@
 ___   
 # 화면 축소 시 그림도 비율적으로 축소하기 
+```html   
+   <img src="./images/snowroad.jpg" class="img-fluid">
+ <!-- <img src="./images/snowroad.jpg" width="600px"> 고정크기 그림사이즈-->            
+
+```
 
 ___   
 # 화면을 구성하는 방식, Grid
