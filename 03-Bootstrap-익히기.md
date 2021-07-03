@@ -1,4 +1,30 @@
 ___   
+# 화면을 구성하는 방식, Grid
+  - 부트스트랩에서는 화면을 12칸으로 나누어서 관리 
+___   
+# 화면 구역을 분할하여 배치하기 
+ ### 아래의 예시는 9:3 으로 분할하는 예제   
+```html   
+<div class="container">
+            <div class="row">
+                <div class="col-9">
+                    <h1>About me</h1>
+                    <h2>IT엔지니어</h2>
+                    <p> 개발을 좋아합니다. </p>
+                    <a href="./index.html"> 홈 화면으로 가기</a>
+                    <br>
+                    <button onclick="whatTimeIsIt()">현재 시각</button>
+                    <hr/>
+                </div>
+            <div class="col-3">
+                <img src="./images/snowroad.jpg" width="600px">
+            </div>                 
+            </div>            
+        </div>
+```   
+![image](https://user-images.githubusercontent.com/61168313/124344788-7e81fb80-dc0f-11eb-9f11-dc01afdf10dc.png)
+
+___   
 # 구역을 구분(div)하여 container클래스 적용으로 공백 확보    
   - class="container"
 ```html
