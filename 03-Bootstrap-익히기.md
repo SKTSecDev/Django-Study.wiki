@@ -1,3 +1,7 @@
+___
+# Grid 기능 
+![image](https://user-images.githubusercontent.com/61168313/124347030-03bfdd00-dc1d-11eb-857f-0351879a935a.png)
+
 ___   
 # 화면 축소 시 그림도 비율적으로 축소하기 
 ```html   
