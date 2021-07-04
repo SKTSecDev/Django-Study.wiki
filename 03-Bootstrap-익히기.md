@@ -1,3 +1,15 @@
+___    
+# 취소 버튼   
+- 형태 
+![image](https://user-images.githubusercontent.com/61168313/124386879-63021800-dd17-11eb-83b4-412a9cf8e5ef.png)
+
+- 코드 
+```html   
+<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+    <span aria-hidden="true">&times;</span>
+</button>
+
+```
 ___   
 # Outline buttons    
   - https://getbootstrap.com/docs/5.0/components/buttons/#outline-buttons    
