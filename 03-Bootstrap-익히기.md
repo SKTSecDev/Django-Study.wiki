@@ -1,6 +1,25 @@
 ___   
-# Modal 
-- 형태 : 3번 형태로 표시   
+# Outline buttons    
+  - https://getbootstrap.com/docs/5.0/components/buttons/#outline-buttons    
+- 형태    
+![image](https://user-images.githubusercontent.com/61168313/124385213-cd16bf00-dd0f-11eb-8679-3b0cdf1c22c0.png)
+- 적용한 결과    
+![image](https://user-images.githubusercontent.com/61168313/124385570-36e39880-dd11-11eb-8d76-125140116812.png)
+
+- 코드 
+```html    
+ <div class="modal-body">
+   <!-- Outline buttons : modal body 내에 버튼 배치 -->
+   <button type="button" class="btn btn-outline-dark">Dark</button>
+ </div>
+```
+___   
+# Modal    
+ 
+- 목적     
+   - 내비게이션 인터페이스와는 달리 정보의 흐름을 가지고 화면을 이동한다기 보다는 꼭 이목을 끌어야하는 화면에서 사용   
+   - 이목을 집중해야 하는 화면을 다른 화면 위로 띄워(Presenting) 표현하는 방식으로 모달로 보이는 화면을 사라지게 하려면 반드시 특정 선택을 해야한다는 특징이 있다. 예를 들어 얼럿을 통해 확인/취소 중 하나를 선택해야 한다거나 액션시트에서 무엇인가 선택을 해야하거나 또는 이메일이나 문자를 작성하는 화면에서는 전송완료 또는 취소 버튼을 통해서만 모달로 보이는 화면을 사라지게 만들 수 있다.      
+- 형태 : 3번 형태로 표시 , https://getbootstrap.com/docs/5.0/components/modal/#live-demo       
 ![image](https://user-images.githubusercontent.com/61168313/124384804-f8001380-dd0d-11eb-9357-815e21cc6867.png)
 
 - 상위 코드 : navbar
