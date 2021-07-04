@@ -1,4 +1,19 @@
 ___    
+# 아이콘 적용하기 
+- 활용 가능한 사이트 : https://fontawesome.com/
+- 사용법 : 사이트에 가입하여 kit code 생성해서 사용 
+- 아래의 kit code 생성 후 head 태그내에 붙여넣기 해서 사용 
+![image](https://user-images.githubusercontent.com/61168313/124387449-b2494800-dd19-11eb-81fc-b803407cfaf5.png)
+- 필요 아이콘을 검색해서 HTML코드를 얻어내어 자신의 사이트에 적용 가능 
+![image](https://user-images.githubusercontent.com/61168313/124387683-76fb4900-dd1a-11eb-8299-543f2a90ce05.png)
+- 코드 예시 
+```html   
+<h5 class="modal-title" id="loginModalLabel"><i class="fas fa-sign-in-alt"></i> Log In</h5>
+``` 
+- 결과 화면 
+![image](https://user-images.githubusercontent.com/61168313/124387780-c9d50080-dd1a-11eb-9b03-551234cd056c.png)
+
+___    
 # 취소 버튼   
 - 형태 
 ![image](https://user-images.githubusercontent.com/61168313/124386879-63021800-dd17-11eb-83b4-412a9cf8e5ef.png)
