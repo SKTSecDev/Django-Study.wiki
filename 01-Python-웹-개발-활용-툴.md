@@ -15,3 +15,5 @@
 - [부트스트랩 템플릿 사용하기](https://startbootstrap.com/) : https://startbootstrap.com/   
    - 템플릿 다운로드 해서 응용하면 웹 페이지 제작이 편리    
    - 부트스트랩 4.6 버전 : https://getbootstrap.com/docs/4.6/getting-started/introduction/
+   - 다양한 template, theme, UI 를 선택할 수 있음
+   ![image](https://user-images.githubusercontent.com/61168313/124374175-fe719980-dcd3-11eb-9197-a634fa62d343.png)
