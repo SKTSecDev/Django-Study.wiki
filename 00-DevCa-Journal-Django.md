@@ -12,7 +12,10 @@ ___
  - 페이지 제목의 약어 : DevCa Journal(Development Capability Journal) Django
  - 작성 툴 : Github Wiki(markdown)
  - 자료 참조법 : 최신 업데이트가 상단에 위치함, 주요 내용은 목차 참조 
-
+___
+# 부트스트랩 
+- 주요 내용 : 설치, navbar, container, grid, spacing, 블로그 리스트 만들기, card, catalog, pagination, footer, modal, icon(fontawesome)
+  [참조링크 부트스트랩 익히기](https://github.com/SKTSecDev/Django-Study/wiki/03-Bootstrap-%EC%9D%B5%ED%9E%88%EA%B8%B0) 
 ___
 # 자바 스크립트 예시 
   - HTML 화면에서 특정 영역을 지정하고 계산기를 구현   
