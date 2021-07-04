@@ -1,4 +1,43 @@
 ___   
+# Modal 
+- 형태 : 3번 형태로 표시   
+![image](https://user-images.githubusercontent.com/61168313/124384804-f8001380-dd0d-11eb-9357-815e21cc6867.png)
+
+- 상위 코드 : navbar
+```html
+              <!-- ul태그로 '로그인' 스타일 하나 만들기  -->
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-toggle="modal" data-target="#loginModal">Login</a>
+                    </li>
+                </ul>
+
+```   
+- 하위 코드 : modal 
+```html    
+  <!-- Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Log In</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    ...
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal end --> 
+
+```   
+
+___   
 # footer 
  - 형태
 ![image](https://user-images.githubusercontent.com/61168313/124381078-88812880-dcfb-11eb-8a15-8b72edbf615c.png)
