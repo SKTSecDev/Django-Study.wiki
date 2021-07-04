@@ -5,7 +5,7 @@ Welcome to the Django-Study wiki!
 [1. Django 개요](#장고-개요)  
 [2. 장고로 웹애플리케이션 개발하기](#장고로-웹애플리케이션-개발하기)
 
-[파이썬 웹개발 활용 툴](https://github.com/SKTSecDev/Django-Study/wiki/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%9B%B9-%EA%B0%9C%EB%B0%9C-%ED%99%9C%EC%9A%A9-%ED%88%B4)
+[파이썬 웹개발 활용 툴](https://github.com/SKTSecDev/Django-Study/wiki/01-Python-%EC%9B%B9-%EA%B0%9C%EB%B0%9C-%ED%99%9C%EC%9A%A9-%ED%88%B4)
 ___
 # Journal 개요
  - 개발 역량 확보의 시행착오를 기록함으로써 참여자들에게 노하우 정보와 경험을 제공하고자 합니다. 
