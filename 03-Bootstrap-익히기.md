@@ -1,4 +1,105 @@
 ___   
+# footer 
+ - 형태
+![image](https://user-images.githubusercontent.com/61168313/124381078-88812880-dcfb-11eb-8a15-8b72edbf615c.png)
+ - 코드
+```html   
+    <!-- Footer-->
+    <footer class="py-5 bg-dark">
+        <div class="container">
+            <p class="m-0 text-center text-white">Copyright &copy; Do It Django 2021</p>
+        </div>
+    </footer>
+```   
+___   
+# pagination
+ - 형태
+![image](https://user-images.githubusercontent.com/61168313/124381109-aea6c880-dcfb-11eb-8f7f-fbe20abc4016.png)
+ - 코드
+```html   
+<!-- Pagination-->
+                    <nav aria-label="Pagination">
+                        <hr class="my-0" />
+                        <ul class="pagination justify-content-center my-4">
+                            <li class="page-item disabled"><a class="page-link" href="#" tabindex="-1" aria-disabled="true">Newer</a></li>
+                            <li class="page-item active" aria-current="page"><a class="page-link" href="#!">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#!">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#!">3</a></li>
+                            <li class="page-item disabled"><a class="page-link" href="#!">...</a></li>
+                            <li class="page-item"><a class="page-link" href="#!">15</a></li>
+                            <li class="page-item"><a class="page-link" href="#!">Older</a></li>
+                        </ul>
+                    </nav>
+```   
+___   
+# search 
+ - 형태 
+![image](https://user-images.githubusercontent.com/61168313/124381296-b31fb100-dcfc-11eb-822a-0cb2ba1b196e.png)
+ - 코드 
+```   
+<!-- Search widget-->
+                <div class="card mb-4">
+                    <div class="card-header">Search</div>
+                    <div class="card-body">
+                        <div class="input-group">
+                            <input class="form-control" type="text" placeholder="Enter search term..."
+                                aria-label="Enter search term..." aria-describedby="button-search" />
+                            <button class="btn btn-primary" id="button-search" type="button">Go!</button>
+                        </div>
+                    </div>
+                </div>
+
+```   
+
+___   
+# category 
+ - 형태
+![image](https://user-images.githubusercontent.com/61168313/124381260-8370a900-dcfc-11eb-9eca-7a075cd29fad.png)
+ - 코드
+```html   
+<!-- Categories widget-->
+                    <div class="card mb-4">
+                        <div class="card-header">Categories</div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-sm-6">
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a href="#!">Web Design</a></li>
+                                        <li><a href="#!">HTML</a></li>
+                                        <li><a href="#!">Freebies</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-6">
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a href="#!">JavaScript</a></li>
+                                        <li><a href="#!">CSS</a></li>
+                                        <li><a href="#!">Tutorials</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+```   
+
+___   
+# card : blog post 
+ - 형태
+![image](https://user-images.githubusercontent.com/61168313/124381239-4f958380-dcfc-11eb-9f97-2905a18ffa85.png)
+ - 코드 
+```html   
+ <!-- Blog post-->
+                            <div class="card mb-4">
+                                <a href="#!"><img class="card-img-top" src="https://dummyimage.com/700x350/dee2e6/6c757d.jpg" alt="..." /></a>
+                                <div class="card-body">
+                                    <div class="small text-muted">January 1, 2021</div>
+                                    <h2 class="card-title h4">Post Title</h2>
+                                    <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reiciendis aliquid atque, nulla.</p>
+                                    <a class="btn btn-primary" href="#!">Read more →</a>
+                                </div>
+                            </div>
+```   
+
+___   
 # ul과 li를 이용해서 Login 스타일을 하나 추가로 생성 
 ```html   
    <ul class="navbar-nav ml-auto">
